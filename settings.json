@@ -1,0 +1,23 @@
+
+{
+    "workbench.colorTheme": "JetBrains Darcula Theme",
+    "editor.semanticHighlighting.enabled": true,
+    "editor.semanticTokenColorCustomizations": {
+        "[JetBrains Darcula Theme]": {
+            "rules": {
+                "class": "#4EC9B0",
+                "interface": "#B8D7A3",
+                "enum": "#B8D7A3",
+                "enumMember": "#B8D7A3",
+                "type": "#4EC9B0",
+                "typeParameter": "#B8D7A3",
+                "function": "#DCDCAA",
+                "method": "#DCDCAA",
+                "property": "#9CDCFE",
+                "variable": "#9CDCFE",
+                "parameter": "#9CDCFE",
+                "namespace": "#4EC9B0"
+            }
+        }
+    }
+}
